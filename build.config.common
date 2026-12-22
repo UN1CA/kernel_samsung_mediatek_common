@@ -1,6 +1,6 @@
 . ${ROOT_DIR}/${KERNEL_DIR}/build.config.constants
 
-ASB_SPL=2026-10-05
+ASB_SPL=2026-12-07
 
 KMI_GENERATION=8
 
